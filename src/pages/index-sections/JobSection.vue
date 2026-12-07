@@ -126,11 +126,11 @@
   const jobs: Job[] = [
     {
       company: 'Glassdome, Inc.',
-      dateRange: 'Oct 2024 - Present',
+      dateRange: 'Oct 2024 - Oct 2026',
       roles: [{
 
         title: 'Head of Backend Software Engineering',
-        dateRange: 'July 2026 - Present',
+        dateRange: 'July 2026 - Oct 2026',
       }, {
         title: 'Mid-Level Backend Software Engineer',
         dateRange: 'Oct 2024 - July 2026',
